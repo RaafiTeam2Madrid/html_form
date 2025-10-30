@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML FORM</title>
+</head>
+<body style="margin: 0; font-family: sans-serif;">
+    <header style="background-color: yellowgreen; color: white; padding: 10px 20px;">
+        <h1 style="margin: 0; text-align: center;">Form Peminjaman Arsip</h1>
+       <nav style="margin-top: 10px;">
+        <ul style="list-style: none; display: flex; gap: 20px; padding: 0; margin: 0; justify-content: center;">
+          <li><a href="#register" style="color: white; text-align: none; font-weight: bold;">Register</a></li>
+          <li><a href="#archive"style="color: white; text-align: none; font-weight: bold;">Archive</a></li>
+          <li><a href="#cs"style="color: white; text-align: none; font-weight: bold;">Information Call Center</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Main -->
+     <main style="padding: 40px;">
+        <!-- Register -->
+        <form action="">
+            <section id="register">
+                <fieldset style="padding: 40px;">
+                    <legend><strong>Register</strong></legend>
+                    <label for="name">Full Name</label><br>
+                    <input type="text" id="name" required placeholder="fill yur name bruh"><br><br>
+                    <label for="email">Email</label><br>
+                    <input type="email" name="email" id="email" placeholder="tyep uname lad"><br><br>
+                    <label for="password">password</label><br>
+                    <input type="password" name="password" id="password" placeholder="make u pw dawg"><br><br>
+                    <label for="date">Date of Birth</label><br>
+                    <input type="date" id="date" name="date" required><br><br>
+                    <label for="avatar">Chose your picture</label><br>
+                    <input type="file" id="avatar" accept="image/png, img/jpeg"><br><br>
+                    <button type="submit">Save</button>
+                    <button type="reset">reset</button>
+                </fieldset>
+            </section>
+        </form>
+        <br><br>
+        
+        <form action="">
+            <section id="archive">
+                <fieldset style="padding: 40px;">
+                    <legend><strong>Archive</strong></legend>
+                    <label for="seacrh">Search</label><br>
+                    <input type="search" id="seacrh" name="seacrh"><br><br>
+                    <label for="radio">Role</label><br>
+                    <label for="">Archivist</label>
+                    <input type="radio" name="checkbox" id="checkbox">
+                    <label for="">Student</label>
+                    <input type="radio" name="checkbox" id="checkbox"><br><br>
+                    <label for="classification">Classification Archive</label><br>
+                    <select name="classification" id="classification">
+                        <option value="Active">Active</option>
+                        <option value="Inactive">Inactive</option>
+                        <option value="Vital">Vital</option>
+                        <option value="Static">Static</option>
+                    </select>
+                </fieldset>
+            </section>
+        </form>
+        <br><br>
+
+        <!-- Information Call Center -->
+        <form action="">
+            <section id="cs">
+                <fieldset style="padding: 40px;">
+                    <legend><strong>Give us your thought</strong></legend>
+                    <input type="text" col="3" placeholder="fill the line with your explaination"><br><br>
+                    <label for="range">Give us your mood</label><br>
+                    <input type="range">
+                </fieldset>
+            </section>
+        </form>
+        <br><br>
+     </main>
+     <!-- footer -->
+    <footer style="background-color: yellowgreen; pad: 20px; color: white; text-align: center;">
+      <p style="margin: 0;">Maked by Raafi Team 2 Madrid</p>
+    </footer>
+</body>
+</html>
